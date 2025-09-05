@@ -1,0 +1,53 @@
+.contenedor-horarios {
+    padding: 1.5rem;
+    background-color: #fdfdfd;
+  }
+  
+  .titulo-horarios {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    text-align: center;
+    color: #2c3e50;
+  }
+  
+  .tarjetas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1rem;
+  }
+  
+  .tarjeta-horario {
+    background-color: #ffffff;
+    border-left: 4px solid #2ecc71;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    padding: 1rem 1.2rem;
+    transition: transform 0.2s ease;
+  }
+  
+  .tarjeta-horario:hover {
+    transform: translateY(-3px);
+  }
+  
+  .tarjeta-horario p {
+    margin: 0.4rem 0;
+    color: #34495e;
+    font-size: 0.95rem;
+  }
+  
+  .tarjeta-horario strong {
+    color: #2c3e50;
+  }
+  .tarjeta-horario.disponible {
+    border: 2px solid green;
+    background-color: #e6ffe6;
+    cursor: pointer;
+  }
+  
+  .tarjeta-horario.reservado {
+    border: 2px solid red;
+    background-color: #ffe6e6;
+    cursor: not-allowed;
+    opacity: 0.6;
+  }

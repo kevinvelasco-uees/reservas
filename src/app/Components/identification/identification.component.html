@@ -1,0 +1,52 @@
+<div class="contenedor" *ngIf="!mostrarSoloAreas">
+  <h2 class="titulo-app">TuTurno v1.1</h2><h5  class="subtitulo-app">By NIGISU</h5>
+
+  <h2 class="titulo">Ingresa tu identificación</h2>
+
+  <div class="formulario">
+    <input
+      type="text"
+      [(ngModel)]="cedula"
+      name="cedula"
+      maxlength="13"
+      required
+      pattern="[0-9]*"
+      placeholder="Ej: 0123456789"
+      class="input-cedula"
+    />
+    <button (click)="consultar()" class="boton-consultar">Consultar</button>
+  </div>
+
+  <div class="tarjetas-grid" *ngIf="pagos.length > 0">
+    <div
+      *ngFor="let pago of pagos"
+      class="tarjeta"
+      [ngStyle]="{ 'border-color': getEstadoColor(pago) }"
+    >
+      <h3>{{ pago.docfechas }}</h3>
+      <p><strong>Total:</strong> ${{ pago.venvaltot }}</p>
+      <p [style.color]="getEstadoColor(pago)">
+        <strong>Estado:</strong> {{ pago.estado?.toUpperCase() || 'DESCONOCIDO' }}
+      </p>
+    </div>
+  </div>
+
+  <div *ngIf="pagos.length > 0" class="resultado-reserva">
+    <button *ngIf="canProceedToReserve()" (click)="procederReserva()" class="btn-proceder">
+      Proceder a la reserva
+    </button>    <p *ngIf="!canProceedToReserve()" class="mensaje-bloqueado">
+      No puede proceder con la reserva porque tiene valores pendientes vencidos.
+    </p>
+  </div>
+</div>
+
+<app-area
+  *ngIf="areasDisponibles.length > 0"
+  [areas]="areasDisponibles"
+  (areaSeleccionada)="obtenerHorarios($event)"
+></app-area>
+<app-horarios
+  *ngIf="horariosDisponibles.length > 0"
+  [horarios]="horariosDisponibles"
+  (horarioSeleccionado)="realizarReserva($event)">
+</app-horarios>

@@ -1,0 +1,114 @@
+.contenedor {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.titulo {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.formulario {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.input-cedula {
+  padding: 10px 15px;
+  font-size: 16px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  width: 250px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.input-cedula:focus {
+  border-color: #007bff;
+}
+
+.boton-consultar {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.boton-consultar:hover {
+  background-color: #0056b3;
+}
+
+.tarjetas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.tarjeta {
+  background: white;
+  padding: 20px;
+  border: 3px solid #ccc;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+}
+
+.tarjeta:hover {
+  transform: translateY(-5px);
+}
+
+.resultado-reserva {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.btn-proceder {
+  padding: 12px 30px;
+  font-size: 16px;
+  background-color: #28a745;
+  border: none;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-proceder:hover {
+  background-color: #218838;
+}
+
+.mensaje-bloqueado {
+  color: #e74c3c;
+  font-weight: bold;
+  font-size: 16px;
+  background-color: #fcebea;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.titulo-app {
+  text-align: center;
+  font-size: 2.6rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 0px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.subtitulo-app {
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 50px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}   

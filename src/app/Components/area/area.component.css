@@ -1,0 +1,40 @@
+.contenedor-areas {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #fafafa;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  }
+  
+  .titulo-areas {
+    text-align: center;
+    font-size: 22px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+  }
+  .tarjeta {
+    background: white;
+    padding: 20px;
+    border: 3px solid #ccc;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+  }
+  .tarjeta-area {
+    background-color: #f0f9ff;
+    border-color: #007bff;
+    border-left: 6px solid #007bff;
+  }
+  
+  .tarjeta:hover {
+    transform: translateY(-5px);
+  }
+  .tarjetas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+  }
+  .tarjeta:hover {
+  transform: translateY(-5px);
+}

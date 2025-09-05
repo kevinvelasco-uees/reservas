@@ -1,0 +1,12 @@
+<div *ngIf="areas.length > 0" class="contenedor-areas">
+    <h3 class="titulo-areas">Áreas disponibles para reservar</h3>
+  
+    <div class="tarjetas-grid">
+      <div *ngFor="let area of areas" class="tarjeta tarjeta-area" (click)="seleccionarArea(area)">
+        <h3>{{ area.arenombre }}</h3>
+        <p><strong>Conjunto Habitacional:</strong> {{ area.EMPRESA }}</p>
+        <p><strong>Capacidad:</strong> {{ area.arecapacidad }} personas</p>
+      </div>
+    </div>
+  </div>
+  

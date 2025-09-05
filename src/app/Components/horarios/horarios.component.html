@@ -1,0 +1,11 @@
+<div *ngIf="horarios.length > 0" class="contenedor-horarios">
+    <h3 class="titulo-horarios">Horarios disponibles</h3>
+    
+    <div class="tarjetas-grid">
+      <div *ngFor="let h of horarios" class="tarjeta tarjeta-horario" (click)="reservarHorario(h.arehmid)"   [ngClass]="{ 'disponible': h.arehmestado === 'D', 'reservado': h.arehmestado === 'R' }"      >
+        <p><strong>Fecha:</strong> {{ formatearFecha(h.arehmfecha) }}</p>
+        <p><strong>Desde:</strong> {{ formatearHora(h.arehmhorini) }}</p>
+        <p><strong>Hasta:</strong> {{ formatearHora(h.arehmhorfin) }}</p>
+      </div>
+    </div>
+  </div>
